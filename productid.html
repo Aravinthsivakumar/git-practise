@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .cont{
+            height: 200px;
+            width: 300px;
+            border: 2px solid black;
+            text-align: center;
+        }
+
+        .main{
+            height: 400px;
+            width: 1500px;
+            display: flex;
+            border: 2px solid black;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        i{
+            position: absolute;
+            top: 30px;
+            right: 100px;
+        }
+
+        form{
+            position: absolute;
+            top: 600px;
+            left: 200px;
+            height: 300px;
+            width: 600px;
+            border: 2px solid black;
+            text-align: center;
+            border-radius: 12px;
+        }
+
+    </style>
+</head>
+<body>
+
+
+
+    <h1 style="text-align: center;">Finance management system</h1>
+    <i class="fa-solid fa-cart-arrow-down fa-xl"></i>
+    <div class="main">
+        <div class="cont">
+            <h3>Product name</h3>
+            <h3>price</h3>
+            <h3>brand</h3>
+            <button>add to cart</button>
+        </div>
+        <div class="cont">
+            <h3>Product name</h3>
+            <h3>price</h3>
+            <h3>brand</h3>
+            <button>add to cart</button>
+        </div>
+        <div class="cont">
+            <h3>Product name</h3>
+            <h3>price</h3>
+            <h3>brand</h3>
+            <button>add to cart</button>
+        </div>
+        <div class="cont">
+            <h3>Product name</h3>
+            <h3>price</h3>
+            <h3>brand</h3>
+            <button>add to cart</button>
+        </div>
+    </div>
+
+    <div>
+        <form action="">
+
+            <h2>Updation of Product</h2>
+            <label for="">Enter the product Id: </label>
+            <input type="number"><br><br>
+
+            <label for="">select field to change: </label>
+            <select name="" id="">
+                <option value="">product name</option>
+                <option value="">product price</option>
+                <option value="">product Descriptio</option>
+                <option value="">product Brand</option>
+                <option value="">product </option>
+            </select>
+            <input type="text" placeholder="Enter the correct value" >
+            <br><br>
+
+            <input type="submit" placeholder="Update">
+            <button>Cancel</button>
+        </form>
+    </div>
+</body>
+</html>
